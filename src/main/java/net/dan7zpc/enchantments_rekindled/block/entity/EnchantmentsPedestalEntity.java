@@ -270,6 +270,7 @@ public class EnchantmentsPedestalEntity extends PedestalEntity {
                 BlockPos checkPos = pos.offset(dx,0,dz);
                 if(isBookshelf(checkPos)){count++;}
                 if(isBookshelf(checkPos.above())){count++;}
+                if(isBookshelf(checkPos.above().above())){count++;}
             }
         }
         if(count > 20){count = 20;}
