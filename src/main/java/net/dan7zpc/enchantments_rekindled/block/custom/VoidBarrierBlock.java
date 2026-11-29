@@ -23,7 +23,7 @@ public class VoidBarrierBlock extends Block {
     @Override
     protected void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
         if(!level.getBlockState(pos.above()).is(Blocks.AIR)) return;
-        if(random.nextInt(1600)>1599) smallVoidBreachEvent(level, pos);
+        if(random.nextInt(1600)>1590) smallVoidBreachEvent(level, pos);
         //super.randomTick(state, level, pos, random);
     }
 
