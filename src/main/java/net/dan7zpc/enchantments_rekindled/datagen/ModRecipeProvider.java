@@ -95,7 +95,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .define('F', Items.FLINT)
                 .unlockedBy(getHasName(ModItems.EXPERIENCE_CRYSTAL.get()),has(ModItems.EXPERIENCE_CRYSTAL.get()))
                 .save(recipeOutput);
-        ShapedRecipeBuilder.shaped(RecipeCategory.MISC,ModItems.ABYSSAL_CATALYST.get(),16)
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC,ModItems.ABYSSAL_CATALYST.get(),6)
                 .pattern(" # ")
                 .pattern("#F#")
                 .pattern(" # ")

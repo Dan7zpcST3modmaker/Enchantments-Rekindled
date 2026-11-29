@@ -1,6 +1,7 @@
 package net.dan7zpc.enchantments_rekindled.block.entity;
 
 import net.dan7zpc.enchantments_rekindled.block.ModBlockTagProvider;
+import net.dan7zpc.enchantments_rekindled.block.ModBlocks;
 import net.dan7zpc.enchantments_rekindled.data.ModCustomDataTypes;
 import net.dan7zpc.enchantments_rekindled.item.ModItemTagProvider;
 import net.dan7zpc.enchantments_rekindled.item.ModItems;
@@ -43,6 +44,7 @@ public class RitualAltarEntity extends BlockEntity {
             new PricedPair(4, ModItems.METAL_SCRAP),
             new PricedPair(16, ModItems.BROKER_SHARD),
             new PricedPair(32, ModItems.NOCTETHER),
+            new PricedPair(36, ModBlocks.METAL_SCRAP_BLOCK.get()),
             new PricedPair(128, ModItems.ABYSSAL_JAM),
             new PricedPair(256, ModItems.VOID_TRINKET)
     );
