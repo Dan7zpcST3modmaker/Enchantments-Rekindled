@@ -1,6 +1,7 @@
 package net.dan7zpc.enchantments_rekindled.block.entity;
 
 import net.dan7zpc.enchantments_rekindled.block.ModBlocks;
+import net.dan7zpc.enchantments_rekindled.item.ModItemTagProvider;
 import net.dan7zpc.enchantments_rekindled.recipe.*;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
@@ -9,8 +10,11 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.Container;
 import net.minecraft.world.Containers;
+import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.AbstractContainerMenu;
@@ -166,6 +170,15 @@ public class NetherBurnerBlockEntity extends SynchronizedBlockEntity{
 
     @Override
     public void setItem(int slot, ItemStack stack) {
+        if(stack.is(ModItemTagProvider.NETHER_BURNER_FUEL)){
+            if(!this.hasRecipe(this.getCurrentRecipe())){return;}
+            assert level != null;
+            if(level.isClientSide()) {
+                return;
+            }
+            this.tryCraft(level,worldPosition,this.getBlockState());
+            return;
+        }
         inventory.insertItem(slot,stack,false);
     }
 
@@ -176,6 +189,7 @@ public class NetherBurnerBlockEntity extends SynchronizedBlockEntity{
 
     @Override
     public boolean canPlaceItem(int slot, ItemStack stack) {
+        if(slot == 0 && stack.is(ModItemTagProvider.NETHER_BURNER_FUEL)) return this.hasRecipe(this.getCurrentRecipe());
         ItemStack current_stack = this.inventory.getStackInSlot(slot);
         if(current_stack.isEmpty()) return true;
         ItemStack comparable_current = current_stack.copy();

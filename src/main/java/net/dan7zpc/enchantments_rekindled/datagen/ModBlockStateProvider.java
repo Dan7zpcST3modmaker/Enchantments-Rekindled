@@ -29,6 +29,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(ModBlocks.INTERLUDIUM_BLOCK);
         blockWithItem(ModBlocks.ABYSSINE_BLOCK);
         blockWithItem(ModBlocks.SLAG_BLOCK);
+        blockWithItem(ModBlocks.METAL_SCRAP_BLOCK);
     }
 
     private void blockWithItem (DeferredBlock<?> deferredBlock){

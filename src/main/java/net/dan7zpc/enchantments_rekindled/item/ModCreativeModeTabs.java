@@ -6,6 +6,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -21,6 +22,9 @@ public class ModCreativeModeTabs {
                     .icon(() -> new ItemStack(ModItems.EXPERIOLITE.get()))
                     .title(Component.translatable("creativetab."+EnchantmentsRekindled.MOD_ID+".mod_items_tab"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(Items.BOOK);
+                        output.accept(ModItems.VOIDBOUND_BOOK);
+                        output.accept(ModItems.GLIMMERING_BOOK);
                         output.accept(ModItems.NYCRIT);
                         output.accept(ModItems.EXPERIENCE_CRYSTAL);
                         output.accept(ModItems.EXPERIOLITE);
@@ -42,12 +46,14 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RITUAL_BLOCK);
                         output.accept(ModItems.VOIDPOWDER);
                         output.accept(ModItems.METAL_SCRAP);
+                        output.accept(ModBlocks.METAL_SCRAP_BLOCK);
                         output.accept(ModItems.VOIDSTEEL_NUGGET);
                         output.accept(ModItems.VOIDSTEEL_INGOT);
                         output.accept(ModBlocks.VOIDSTEEL_BLOCK);
                         output.accept(ModItems.BROKER_SHARD);
                         output.accept(ModItems.NOCTETHER);
                         output.accept(ModItems.ABYSSAL_JAM);
+                        output.accept(ModItems.ABYSSAL_CATALYST);
                         output.accept(ModItems.VOID_TRINKET);
                         output.accept(ModBlocks.BROKERITE);
                         output.accept(ModItems.VOIDOLITE);

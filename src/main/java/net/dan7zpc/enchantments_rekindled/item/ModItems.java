@@ -66,25 +66,39 @@ public class ModItems {
 
     public static final DeferredItem<Item> VOIDOLITE = ITEMS.register("voidolite",
             ()-> new QuickTooltipItem(new Item.Properties(),"voidolite","voidolite_shift",""));
+
     public static final DeferredItem<Item> ABYSSAL_ESSENCE = ITEMS.register("abyssal_essence",
             ()-> new QuickTooltipItem(new Item.Properties(),"abyssal_essence","",""));
 
-
-
     public static final DeferredItem<Item> GLIMMER_ALLOY_INGOT = ITEMS.register("glimmer_alloy_ingot",
             ()-> new Item(new Item.Properties()));
+
     public static final DeferredItem<Item> PROLOGIUM = ITEMS.register("prologium",
             () -> new Item(new Item.Properties()));
+
     public static final DeferredItem<Item> RAW_INTERLUDIUM = ITEMS.register("raw_interludium",
             () -> new Item(new Item.Properties()));
+
     public static final DeferredItem<Item> INTERLUDIUM = ITEMS.register("interludium_ingot",
             () -> new Item(new Item.Properties()));
+
     public static final DeferredItem<Item> ABYSSINE = ITEMS.register("abyssine_ingot",
             () -> new Item(new Item.Properties()));
+
     public static final DeferredItem<Item> ENCHANTMENT_UPGRADE_TEMPLATE = ITEMS.register("enchantment_upgrading_template",
             () -> new QuickTooltipItem(new Item.Properties(),"enchantment_upgrading_template","enchantment_upgrading_template_shift",""));
+
     public static final DeferredItem<Item> ABYSSINE_RUNIC_TEMPLATE = ITEMS.register("abyssine_runic_template",
             () -> new QuickTooltipItem(new Item.Properties(),"abyssine_runic_template","abyssine_runic_template_shift",""));
+
+    public static final DeferredItem<Item> ABYSSAL_CATALYST = ITEMS.register("abyssal_catalyst",
+            () -> new QuickTooltipItem(new Item.Properties().stacksTo(16),"abyssal_catalyst","",""));
+
+    public static final DeferredItem<Item> VOIDBOUND_BOOK = ITEMS.register("voidbound_book",
+            () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> GLIMMERING_BOOK = ITEMS.register("glimmering_book",
+            () -> new Item(new Item.Properties()));
 
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);

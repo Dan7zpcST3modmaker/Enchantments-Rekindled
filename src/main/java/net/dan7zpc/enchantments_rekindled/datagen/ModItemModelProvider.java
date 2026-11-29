@@ -38,5 +38,8 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.ABYSSINE.get());
         basicItem(ModItems.ENCHANTMENT_UPGRADE_TEMPLATE.get());
         basicItem(ModItems.ABYSSINE_RUNIC_TEMPLATE.get());
+        basicItem(ModItems.ABYSSAL_CATALYST.get());
+        basicItem(ModItems.VOIDBOUND_BOOK.get());
+        basicItem(ModItems.GLIMMERING_BOOK.get());
     }
 }

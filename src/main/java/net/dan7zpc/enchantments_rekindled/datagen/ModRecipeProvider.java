@@ -95,6 +95,22 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .define('F', Items.FLINT)
                 .unlockedBy(getHasName(ModItems.EXPERIENCE_CRYSTAL.get()),has(ModItems.EXPERIENCE_CRYSTAL.get()))
                 .save(recipeOutput);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC,ModItems.ABYSSAL_CATALYST.get(),16)
+                .pattern(" # ")
+                .pattern("#F#")
+                .pattern(" # ")
+                .define('#', ModItems.INTERLUDIUM)
+                .define('F', ModItems.ABYSSAL_ESSENCE)
+                .unlockedBy(getHasName(ModItems.ABYSSAL_ESSENCE.get()),has(ModItems.ABYSSAL_ESSENCE.get()))
+                .save(recipeOutput);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC,ModItems.GLIMMERING_BOOK.get())
+                .pattern(" # ")
+                .pattern("#F#")
+                .pattern(" # ")
+                .define('#', ModItems.GLIMMER_ALLOY_INGOT)
+                .define('F', Items.BOOK)
+                .unlockedBy(getHasName(ModItems.GLIMMER_ALLOY_INGOT.get()),has(ModItems.GLIMMER_ALLOY_INGOT.get()))
+                .save(recipeOutput);
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC,ModBlocks.ENCHANTMENTS_PEDESTAL.get())
                 .pattern("III")
                 .pattern("POP")
@@ -124,6 +140,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         brick_recipe(recipeOutput,ModBlocks.ENCHANTMENTS_STONE.get(),ModBlocks.ENCHANTMENTS_BRICKS.get());
         storage_block_2_by_2(RecipeCategory.BUILDING_BLOCKS,recipeOutput,ModItems.BROKER_SHARD.get(),ModBlocks.BROKERITE.get());
         storage_block_3_by_3(RecipeCategory.MISC,recipeOutput,ModItems.GLIMMER_ALLOY_INGOT.get(),ModBlocks.GLIMMER_ALLOY_BLOCK.get());
+        storage_block_3_by_3(RecipeCategory.MISC,recipeOutput,ModItems.METAL_SCRAP.get(),ModBlocks.METAL_SCRAP_BLOCK.get());
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC,ModBlocks.RITUAL_BLOCK.get())
                 .pattern("PEP")
                 .pattern("EGE")

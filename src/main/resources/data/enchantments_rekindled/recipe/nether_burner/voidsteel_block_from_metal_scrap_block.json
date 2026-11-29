@@ -1,0 +1,11 @@
+{
+  "type": "enchantments_rekindled:nether_burner",
+  "ingredients": [
+    {"item": "enchantments_rekindled:metal_scrap_block"},
+    {"item": "enchantments_rekindled:metal_scrap_block"},
+    {"item": "enchantments_rekindled:metal_scrap_block"}
+  ],
+  "result": {
+    "id": "enchantments_rekindled:voidsteel_block"
+  }
+}

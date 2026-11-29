@@ -37,6 +37,7 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.VOIDSTEEL_BLOCK.get())
                 .add(ModBlocks.INTERLUDIUM_BLOCK.get())
                 .add(ModBlocks.ABYSSINE_BLOCK.get())
+                .add(ModBlocks.METAL_SCRAP_BLOCK.get())
         ;
         tag(BlockTags.MINEABLE_WITH_SHOVEL)
                 .add(ModBlocks.SLAG_BLOCK.get())

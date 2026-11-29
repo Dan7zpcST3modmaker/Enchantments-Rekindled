@@ -42,6 +42,8 @@ public class ModBlocks {
                     .strength(-1)
                     .sound(SoundType.STONE)
                     .randomTicks()
+                    .pushReaction(PushReaction.BLOCK)
+                    .explosionResistance(9999)
             ));
     public static final DeferredBlock<Block> ENCHANTMENTS_BRICKS = registerBlock("enchantments_bricks",
             ()-> new Block(BlockBehaviour.Properties.of()
@@ -149,6 +151,11 @@ public class ModBlocks {
                     .strength(4)
                     .sound(SoundType.NETHER_WART)
                     .requiresCorrectToolForDrops()
+            ));
+    public static final DeferredBlock<Block> METAL_SCRAP_BLOCK = registerBlock("metal_scrap_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2)
+                    .sound(SoundType.ANCIENT_DEBRIS)
             ));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block){
