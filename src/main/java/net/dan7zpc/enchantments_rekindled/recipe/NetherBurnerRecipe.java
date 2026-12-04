@@ -30,10 +30,13 @@ public record NetherBurnerRecipe(List<Ingredient> ingredients, ItemStack outputI
         if(level.isClientSide()){
             return false;
         }
+        if(input.isEmpty())return false;
         if(input.size()!=ingredients.size())return false;
         for(int i = 0; i < ingredients.size(); i++){
             Ingredient blockIngredient = ingredients.get(i);
-            boolean match = blockIngredient.test(input.getItem(i));
+            ItemStack stack = input.getItem(i);
+            if(stack == ItemStack.EMPTY)return false;
+            boolean match = blockIngredient.test(stack);
             if(!match)return false;
         }
 

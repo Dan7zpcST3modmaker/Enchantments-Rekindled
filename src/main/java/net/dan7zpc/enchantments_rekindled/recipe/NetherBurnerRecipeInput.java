@@ -9,6 +9,8 @@ import java.util.List;
 public record NetherBurnerRecipeInput(List<Ingredient> ingredients) implements RecipeInput {
     @Override
     public ItemStack getItem(int i){
+        if(ingredients.isEmpty())return ItemStack.EMPTY;
+        if(ingredients.get(i).isEmpty())return ItemStack.EMPTY;
         return ingredients.get(i).getItems()[0];
     }
 
